@@ -1,0 +1,3 @@
+<img src="https://github.com/pmvs-2021/labrabota11gruppa13-forest-bananas/blob/80eb65ff9b6cb99419f80b11f58931f2b3b4d81a/ScreanShots/favoritesWiki.png"/>
+<img src="https://github.com/pmvs-2021/labrabota11gruppa13-forest-bananas/blob/80eb65ff9b6cb99419f80b11f58931f2b3b4d81a/ScreanShots/homeWiki.png"/>
+<img src="https://github.com/pmvs-2021/labrabota11gruppa13-forest-bananas/blob/80eb65ff9b6cb99419f80b11f58931f2b3b4d81a/ScreanShots/calendarWiki.png"/>
