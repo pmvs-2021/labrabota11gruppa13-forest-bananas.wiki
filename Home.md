@@ -11,3 +11,5 @@
 * [Схема базы данных]()
 
 * [Презентация проекта]()
+
+* [Диаграмма файлов приложения](https://github.com/pmvs-2021/labrabota11gruppa13-forest-bananas.wiki.git)
